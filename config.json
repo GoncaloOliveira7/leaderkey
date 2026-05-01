@@ -1,0 +1,77 @@
+{
+  "actions" : [
+    {
+      "key" : "f",
+      "type" : "application",
+      "value" : "/Applications/Firefox.app"
+    },
+    {
+      "key" : "d",
+      "type" : "application",
+      "value" : "/Applications/WezTerm.app"
+    },
+    {
+      "key" : "s",
+      "type" : "application",
+      "value" : "/Applications/Spotify.app"
+    },
+    {
+      "key" : "v",
+      "type" : "application",
+      "value" : "/Applications/Visual Studio Code.app"
+    },
+    {
+      "key" : "o",
+      "type" : "application",
+      "value" : "/Applications/Obsidian.app"
+    },
+    {
+      "key" : "b",
+      "type" : "application",
+      "value" : "/Applications/Bitwarden.app"
+    },
+    {
+      "key" : "e",
+      "type" : "application",
+      "value" : "/Applications/Microsoft Outlook.app"
+    },
+    {
+      "actions" : [
+        {
+          "key" : "d",
+          "type" : "application",
+          "value" : "/Applications/Discord.app"
+        },
+        {
+          "key" : "t",
+          "type" : "application",
+          "value" : "/Applications/Microsoft Teams.app"
+        }
+      ],
+      "iconPath" : "message",
+      "key" : "t",
+      "label" : "Messaging",
+      "type" : "group"
+    },
+    {
+      "actions" : [
+        {
+          "iconPath" : "powersleep",
+          "key" : "s",
+          "type" : "command",
+          "value" : "osascript -e 'tell app \"System Events\" to sleep'"
+        }
+      ],
+      "iconPath" : "apple.logo",
+      "key" : "y",
+      "label" : "System",
+      "type" : "group"
+    },
+    {
+      "key" : "x",
+      "type" : "command",
+      "value" : "wezterm start -- nvim ."
+    }
+  ],
+  "type" : "group"
+}
